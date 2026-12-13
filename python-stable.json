@@ -2,15 +2,15 @@
   "payload": {
     "app_id": "tax-workbench",
     "channel": "stable",
-    "version": "0.3.31",
-    "size": 852592,
-    "sha256": "11ba7e8cc811df96c938ccae8194361dbd0c59087ae9f9a8605aba40aff05d1a",
+    "version": "0.3.32",
+    "size": 853938,
+    "sha256": "45d6dd40e74f868af2ab0321df69d235d928ac3723e05fc48ccd707f35ec4b83",
     "urls": [
-      "https://api.github.com/repos/xArsenn/tax-workbench-updates/contents/packages/tax-workbench-python-0.3.31.zip?ref=main",
-      "https://raw.githubusercontent.com/xArsenn/tax-workbench-updates/main/packages/tax-workbench-python-0.3.31.zip"
+      "https://api.github.com/repos/xArsenn/tax-workbench-updates/contents/packages/tax-workbench-python-0.3.32.zip?ref=main",
+      "https://raw.githubusercontent.com/xArsenn/tax-workbench-updates/main/packages/tax-workbench-python-0.3.32.zip"
     ],
-    "notes": "登录电子税局支持双击企业行，保留右键编辑。隐藏连接说明，缩短未连接时的等待，沿用日常 Chrome 和现有扩展。",
+    "notes": "浅色工作台、企业列表排序和状态配色、开票步骤与风险提示。",
     "min_python": "3.10"
   },
-  "signature": "ncBgKMZIJ3IyBEwlHu2eiiUMRVexBR0il24SiAttcc/aQbWHobViwyDNhq7FbVgndBJFF16bhUE5NY3yBn5H4jpZXBEcow0TDSqFVFJkfA1/RCZ5emtd3uYrzlL8Qr57mCBRSQQ1HiZITlNazvTuYEUrwlFYZF/Xb3PRBRXCrg8ET38fjuArjvfvBP9wuYnM5NrP78U64KSKWzKUWd8R/51/HmJ3Ujd1pdYWq1rjgR9Ofp6noxWO84mnQt50DyikUHmFXfRzx+pEn29aA3VkMB9vwJ+RNnz2iBORO9JRqDGd5UQwXm2OxsR+MoJkl4pSxX+IwmVCkaYFyXoRUFk1Pkkz1V5mNXCmezYXsKyKZKMWeivrJYyd6qCqqdCy3JRS2qsmLmZKx3p27qQYHEMOL0jzjH0Q5ujxLUVTdpmtq0TromuHHh3Rq0T2Th/Gqba2SaiIXg4ZTnXophTbWzBljAP++IP8LmenXgccMblcwsAlPMT07nzNJIWzNjqNda9J"
+  "signature": "rDVXgKHqas0FUJrY13FAdSstxh795WiLS3voqI0p/QUTsKghAcfjHqtaJs/N3qA48KAGG6rpx/rsyTJCKT9pSdPIv1AhFA+wPkUWjOXlsfM+X9hcU+c+nzLkTKzWoX7UbiJ5h4fH1sLxKO4HreKJZvKVVQpudA1NSzIpap5vgWZG87AegISdDVFv/GT4HGCqTDr5H+gtaCqufTo0+El2EVzfcdl7qBevrxznjFhLi0Myy3+wS3MHLH9zitP6CLrCM4Q2QdffS/MYbl74owVdfEBIsa3zd27+Y0f5Qn4LLbQSgjUbddXeTEFhuQ+D0GGQL+eGbJcFFL2qSXuFteg+LjvGDEyhcX7RplmWwMNWlipXOQYc2K5WReo0kJiJJUtiVa3s2WTqiFPJiGPSpmrTC3I5dVpg+e0dPqRURCM50s5vyhciFmj+y1Am2JioCK3qHrOopIyD/wZI91FrwmpqlgxDem4JE4anM0VM81cBa0sjWsVB6LxxyCFnpMpQqfLw"
 }
