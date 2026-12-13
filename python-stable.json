@@ -2,15 +2,15 @@
   "payload": {
     "app_id": "tax-workbench",
     "channel": "stable",
-    "version": "0.3.27",
-    "size": 846910,
-    "sha256": "3b64101afe9693cba51686502ddd3d8cb2a941ef3a19e435da0a67bed514b097",
+    "version": "0.3.30",
+    "size": 852493,
+    "sha256": "4e838fa3de30966d443fc69e4755967f84c76c3c94de4d1be7ddce05b7691d55",
     "urls": [
-      "https://api.github.com/repos/xArsenn/tax-workbench-updates/contents/packages/tax-workbench-python-0.3.27.zip?ref=main",
-      "https://raw.githubusercontent.com/xArsenn/tax-workbench-updates/main/packages/tax-workbench-python-0.3.27.zip"
+      "https://api.github.com/repos/xArsenn/tax-workbench-updates/contents/packages/tax-workbench-python-0.3.30.zip?ref=main",
+      "https://raw.githubusercontent.com/xArsenn/tax-workbench-updates/main/packages/tax-workbench-python-0.3.30.zip"
     ],
-    "notes": "本机 Chrome 优先，内置批量开票助手脚本。北京和深圳支持登录后从已校验的真实模板继续到批量导入，图片和短信由本人验证，最终开票由本人复核确认。",
+    "notes": "修复桌面版点击登录没有反应。使用日常 Chrome，自动填表需在系统管理加载 Chrome 登录扩展。图片和短信由本人验证。",
     "min_python": "3.10"
   },
-  "signature": "grsB/x5z/rU1DenpfCnh5PPhXml1cFba/t6E/CBZww+jJ5howFqXRbBdsUkRGpqhhaLCR+VLdphe0XrQiOp5RhVrVJ5+LgpreQxLlDkgcn+AVyaKSqrTTtxu7/mML9LXCQAmvXcIbDcEdLwIJ452NL3rIjby6eczrcp2Oujy4KB/mbYAY4rr40e87yFJxbXErcptdotNhH9BRgW/Jv+at+MTfrfESD4DotPjuDe7718qVERAhE8V250j6emMeXB/YREjJFBMx3mtS6KlSl45kFf0YQAO40+w4DvP/Ug7CogwQs7QqKYx3frsxZ9hJHhW8nwPMzcUKcum+8ZtvGY30iUsB9PdKnTrdE+AsWGg5sICZ/d9C8vnUuFBDswe5GWdPsJ4onQBtfvANSf5PUwyv4MjHwVgaMn6ZgX+VnSHTeRFiW1dIX1FgGMdIEeHwkAleVmJ5Sv32JyXBvPIH+7bVpfKxAt7aQMzTW2EsWJ9uZqPeAhijjhxvymZQ6CmcpFd"
+  "signature": "P7B5RYAJYG+PveEUAqJDl1YG6/nCexvlaJOamzAPxfZM4vGGxc1Xr1jbLH4i0fRzMBHgysf2uSAjrQVXHHkxY/3/H9v2Pty0pmjMLVhxHi8ke9VsKG0DFhtwlPzrbuYKKTMh146+NjOkcMRBykbBo8QO1/Yau7uBX5AOfGfSHGJXcw4L3nZ5fnPig9OM0tph9nWut15OWEu+/Q6U39g/sSosYWj5WYlwkCS3wHoaKbsXxpF0bGJ82ABvJY5xGAj/ScklgYGbhA6BqxFHERq2VLiimg32cS9/gTzRUWrhd72wUzrLCovdhpRmOgYxNhp97CK/3y5GLqnIFMoMsbqiFnOf8ew7ISu6uzWzMLu0v+X/N+Q/7tdGpI9u4Q+lo+e0VEEHNHrpAddUNDfOQMYFe0BD7vjGZ+6xYja7akHq2uEwJzSHDdTgcJq3EKptKuqYW2eRa5YQELKanzB2VRMEU71Cd1Eztr1k/LYYSusQib7EjlicXBAJ5ybC1X9bri85"
 }
